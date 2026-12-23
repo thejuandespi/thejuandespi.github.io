@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n}from"./theme.DYnbion8.js";var r=document.querySelector(`.theme`),i=document.querySelector(`meta[name="theme-color"]`),a=()=>{r.setAttribute(`aria-pressed`,String(n())),i.content=n()?i.dataset.dark:i.dataset.light};a(),e(a),r.addEventListener(`click`,t);
