@@ -1,4 +1,12 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found, John Despi</title><meta name="description" content="This page does not exist."><meta name="theme-color" content="#c8ff00"><meta property="og:title" content="Page not found, John Despi"><meta property="og:description" content="This page does not exist."><link rel="canonical" href="https://johndespi.dev/404/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preload" href="/_astro/handjet-latin-wght-normal.H6aOQ30H.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/archivo-latin-standard-normal.DY7AcnAa.woff2" as="font" type="font/woff2" crossorigin><script>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found, John Despi</title><meta name="description" content="This page does not exist."><meta name="theme-color" content="#c8ff00" data-light="#c8ff00" data-dark="#0c4029"><meta property="og:title" content="Page not found, John Despi"><meta property="og:description" content="This page does not exist."><link rel="canonical" href="https://johndespi.dev/404/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preload" href="/_astro/handjet-latin-wght-normal.H6aOQ30H.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/archivo-latin-standard-normal.DY7AcnAa.woff2" as="font" type="font/woff2" crossorigin><script>
       document.documentElement.classList.add('js');
-    </script><link rel="stylesheet" href="/_astro/Page.CcuVVSD1.css"><style>.lost[data-astro-cid-ibpinaeu]{min-height:100svh;padding:var(--margin);background:var(--lime);flex-direction:column;justify-content:center;align-items:flex-start;gap:32px;display:flex}h1[data-astro-cid-ibpinaeu]{font-size:clamp(4rem,15vw,14rem)}a[data-astro-cid-ibpinaeu]{border-bottom:2px solid}
+      // before the first paint, so a dark page never flashes light
+      try {
+        if (localStorage.getItem('theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          const bar = document.querySelector('meta[name="theme-color"]');
+          bar.content = bar.dataset.dark;
+        }
+      } catch {}
+    </script><link rel="stylesheet" href="/_astro/Page.Ytp3Tabg.css"><style>.lost[data-astro-cid-ibpinaeu]{min-height:100svh;padding:var(--margin);background:var(--field);flex-direction:column;justify-content:center;align-items:flex-start;gap:32px;display:flex}h1[data-astro-cid-ibpinaeu]{font-size:clamp(4rem,15vw,14rem)}a[data-astro-cid-ibpinaeu]{border-bottom:2px solid}
 </style></head><body><main class="lost" data-astro-cid-ibpinaeu><h1 class="heavy" data-astro-cid-ibpinaeu>Nothing<br data-astro-cid-ibpinaeu>in here.</h1><a class="pixel" href="/" data-astro-cid-ibpinaeu>Back to the start</a></main></body></html>
